@@ -22,6 +22,6 @@ EMG的文档进行了重组，将更多的文献内容转移到了Wiki页面，�
 EMG的：[视频教程](https://www.bilibili.com/video/BV18h411176w/)
 
 # EMG-Version迭代
-
+点击看查[Version](https://github.com/liaosunny123/EpicMoMiraiG/wiki/version)
 
 
